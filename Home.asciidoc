@@ -1,0 +1,14 @@
+=Welcome to the PowerMod wiki!=
+
+this is my wiki page for powershell  will display information on mypersonal PowerShell functions and modules
+
+
+==Scripts will be shown as below:==
+
+script examples:
+
+^[Superscript example]^
+
+`[Subscript example]`
+
+===-KingBill# ===
